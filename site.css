@@ -1,0 +1,83 @@
+/* Site de entrada, no desenho aprovado em 19-20/12/2026. */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: "Segoe UI", Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.5; color: #1f2937; background: #f8fafc; }
+a { color: #0f766e; }
+button { font-family: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #f97316; outline-offset: 2px; }
+.topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 28px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+.marca { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; color: #0f172a; text-decoration: none; }
+.pol { font-size: 14px; color: #475569; }
+main { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 48px 32px; }
+footer { padding: 18px 32px; text-align: center; font-size: 14px; color: #64748b; }
+h1 { margin: 0; font-size: 32px; line-height: 1.2; color: #0f172a; }
+h1.grande { font-size: 42px; }
+h2 { margin: 0; font-size: 20px; line-height: 1.35; color: #0f172a; }
+.abre { margin: 14px 0 24px; font-size: 18px; color: #475569; }
+.peq { font-size: 15px; color: #64748b; }
+.btn, .btn2 { display: inline-block; font-size: 17px; font-weight: 600; padding: 12px 22px; border-radius: 10px; border: 1.5px solid #0f766e; background: #0f766e; color: #fff; text-decoration: none; }
+.btn:hover { background: #115e59; }
+.btn2 { background: #fff; color: #0f766e; }
+.btn.big { font-size: 20px; padding: 16px 30px; }
+.lk { border: 0; padding: 4px; background: none; color: #0f766e; font-size: 15px; text-decoration: underline; }
+.colunas { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
+.passos { margin: 28px 0 0; padding-left: 22px; }
+.passos li { margin-bottom: 10px; }
+.saiba { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 14px; padding: 22px 26px; }
+.saiba ul { margin: 10px 0 0; padding-left: 20px; }
+.saiba li { margin-bottom: 8px; }
+.aviso { margin: 0 0 24px; padding: 14px 18px; background: #fff7ed; border: 1px solid #fdba74; border-radius: 12px; }
+.aviso p { margin: 0 0 8px; } .aviso p:last-child { margin: 0; }
+.so-celular { display: none; }
+
+.instala { margin: 26px 0 0; }
+.etapas { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.etapas li { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px 22px; }
+.etapas p { margin: 4px 0 0; }
+.etapas .aviso { margin-top: 12px; }
+.figura { cursor: default; }
+.fim { font-weight: 700; } .fim.ok { color: #166534; } .fim.ruim { color: #b91c1c; }
+#soFigura { margin: 14px 0 0; }
+body.ao-lado main { margin-left: 0; padding-left: 28px; padding-top: 18px; font-size: 15.5px; }
+body.ao-lado h1 { font-size: 25px; } body.ao-lado .abre { margin: 4px 0 12px; font-size: 16px; }
+body.ao-lado .etapas { gap: 8px; } body.ao-lado .etapas li { padding: 10px 18px; } body.ao-lado .acao { margin-top: 6px; }
+body.ao-lado h2 { font-size: 17px; } body.ao-lado .acao button { font-size: 15px; padding: 7px 16px; }
+body.ao-lado .espera { margin-top: 10px; padding: 12px 18px; } body.ao-lado .linhaEspera { display: block; font-size: 16px; } body.ao-lado .linhaEspera span { display: block; }
+body.ao-lado .demorou { flex-wrap: wrap; } body.ao-lado .demorou div { flex-basis: 100%; }
+.azul, .cinza { display: inline-block; white-space: nowrap; font-size: 15px; font-weight: 600; padding: 9px 18px; border-radius: 999px; background: #1a73e8; color: #fff; }
+.cinza { background: #fff; color: #1f2937; border: 1px solid #cbd5e1; font-weight: 400; }
+.alvo { outline: 3px solid #f97316; outline-offset: 3px; margin: 6px; }
+.acao { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin: 14px 0 2px; }
+.espera { display: flex; align-items: center; gap: 22px; margin-top: 24px; padding: 20px 24px; background: #fff; border: 2px solid #0f766e; border-radius: 14px; }
+.espera > div { flex: 1; } .espera p { margin: 0 0 6px; }
+.linhaEspera { display: flex; justify-content: space-between; gap: 16px; font-size: 18px; } .linhaEspera span { font-size: 15px; color: #64748b; }
+.roda { flex: none; width: 48px; height: 48px; border: 6px solid #ccfbf1; border-top-color: #0f766e; border-radius: 50%; animation: gira 1.2s linear infinite; }
+.barra { height: 8px; margin-top: 10px; border-radius: 4px; background: #e2e8f0; overflow: hidden; }
+.barra i { display: block; width: 30%; height: 100%; background: #0f766e; animation: vai 2.4s ease-in-out infinite alternate; }
+@keyframes gira { to { transform: rotate(360deg); } }
+@keyframes vai { from { margin-left: 0; } to { margin-left: 70%; } }
+@media (prefers-reduced-motion: reduce) { .roda, .barra i { animation: none; } }
+.demorou { display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 18px 22px; background: #fff7ed; border: 1px solid #fb923c; border-radius: 14px; }
+.demorou div { flex: 1; } .demorou p { margin: 4px 0 0; }
+.concluida { display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 18px 22px; background: #f0fdf4; border: 2px solid #16a34a; border-radius: 14px; }
+.concluida div { flex: 1; } .concluida b { font-size: 18px; color: #166534; } .concluida p { margin: 4px 0 0; }
+.btn:disabled { opacity: .45; cursor: default; }
+
+.centro { max-width: 800px; margin: 0 auto; text-align: center; }
+.selo { display: inline-block; margin-bottom: 14px; padding: 4px 12px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
+.centro .aviso { margin-top: 18px; text-align: left; }
+.pronto { display: flex; align-items: center; gap: 24px; padding: 26px; text-align: left; background: #fff; border: 2px solid #0f766e; border-radius: 14px; }
+.pronto p { margin: 10px 0 0; }
+
+.texto { max-width: 760px; }
+.texto h2 { margin-top: 30px; }
+.texto p, .texto ul { margin: 8px 0 0; } .texto li { margin-bottom: 6px; }
+
+@media (max-width: 860px) {
+  main { padding: 28px 18px; }
+  .topo { padding: 12px 18px; }
+  .colunas { grid-template-columns: 1fr; }
+  h1.grande { font-size: 32px; }
+  .demorou, .pronto { flex-direction: column; align-items: flex-start; }
+}
+@media (hover: none) and (pointer: coarse) and (max-width: 860px) { .so-computador { display: none; } .so-celular { display: block; } }

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparador de remédios</title>
+  <meta name="description" content="Encontre o menor preço para o seu remédio. Compara os preços que você vê na sua conta de quatro farmácias e deixa a cesta pronta para você pagar.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="topo"><a class="marca" href="./"><img src="icones/icone.svg" alt="" width="28" height="28">Comparador de remédios</a><a class="pol" href="privacidade.html">Política de privacidade</a></header>
+
+  <main>
+    <section id="entrada" class="vista">
+      <p id="semComparador" class="aviso" hidden><b>O comparador não está neste Chrome.</b> Ele pode ter sido removido ou desligado. Instale de novo para usar o atalho.</p>
+      <div class="colunas">
+        <div>
+          <h1 class="grande">Encontre o menor preço para o seu remédio</h1>
+          <p class="abre">O Comparador acessa os sites das farmácias com a sua conta, pesquisa os preços dos remédios solicitados e indica qual a melhor compra que pode ser feita.</p>
+          <ol class="passos">
+            <li><b>Seus remédios:</b> você informa quais usa. Uns 5 minutos, uma vez só.</li>
+            <li><b>Comparar:</b> o comparador confere os preços nas 4 farmácias, com os seus descontos.</li>
+            <li><b>Comprar:</b> você escolhe onde, ele põe na cesta e você paga no site da farmácia.</li>
+          </ol>
+          <p class="instala so-computador"><a class="btn big" href="#instalar">Instalar no Chrome (grátis)</a></p>
+          <p class="so-celular aviso">O comparador só funciona no computador. Abra este site no Chrome do seu computador.</p>
+          <p class="peq so-computador">Funciona no Chrome, no computador. Leva 1 minuto.</p>
+        </div>
+        <aside class="saiba"><h2>Antes de instalar, saiba que o comparador:</h2>
+          <ul>
+            <li>guarda a sua lista de remédios <b>só neste computador</b>. Ninguém mais vê, nem nós;</li>
+            <li>abre os sites das farmácias <b>na sua conta</b> para ler os preços com os seus descontos;</li>
+            <li><b>nunca</b> finaliza a compra, nunca paga e nunca vê a sua senha ou o cartão;</li>
+            <li>só usa o seu <b>CPF</b> se você quiser: ele fica neste computador e só é enviado ao site da farmácia, para ativar descontos;</li>
+            <li>permite guardar uma cópia da lista ou apagar tudo quando você quiser, em Parâmetros gerais.</li>
+          </ul></aside>
+      </div>
+    </section>
+
+    <section id="instalar" class="vista" hidden>
+      <h1>Como instalar pela loja do Chrome</h1>
+      <p class="abre">A instalação é feita em <b>3 passos</b>. Faça um de cada vez, na ordem.</p>
+      <ol class="etapas">
+        <li id="passo1"><h2>Passo 1: abrir a loja do Chrome</h2>
+          <p>Abre a página do comparador na loja, numa janela à direita. Esta página continua aqui, para você seguir os passos.</p>
+          <div class="acao"><button class="btn" id="abrirLoja">Abrir a loja</button><span class="fim" role="status"></span><button class="btn2 inicio" hidden>Voltar para o início</button></div>
+          <p id="semLoja" class="aviso" role="status" hidden><b>O comparador ainda não está na loja do Chrome.</b> Falta pouco. Volte a este site em breve.</p>
+          <p id="bloqueada" class="aviso" role="status" hidden><b>O Chrome não deixou a loja abrir.</b> Clique de novo em "Abrir a loja". Se não abrir, procure no alto do Chrome, à direita, o aviso de janela bloqueada, clique nele e permita as janelas deste site.</p></li>
+        <li id="passo2" hidden><h2>Passo 2: pedir a instalação</h2>
+          <p>Na janela da loja, à direita, clique neste botão azul. O Chrome mostra uma pergunta no alto.</p>
+          <div class="acao"><span class="azul alvo figura">Usar no Chrome</span><span class="fim" role="status"></span></div></li>
+        <li id="passo3" hidden><h2>Passo 3: confirmar a instalação</h2>
+          <p>Na pergunta do Chrome, clique neste botão. O aviso "Ler e alterar seus dados em vários websites" é do Chrome e quer dizer que o comparador pode usar sua identificação para consultar os sites das farmácias.</p>
+          <div class="acao"><span class="azul alvo figura">Adicionar extensão</span><span class="fim" role="status"></span></div></li>
+      </ol>
+      <p id="soFigura" class="aviso" role="status" hidden><b>Este botão é só uma figura.</b> Clique no botão igual a ele, na janela da loja.</p>
+      <div id="espera" class="espera" role="status" hidden><span class="roda"></span><div><p class="linhaEspera"><b>Em andamento: esperando a instalação…</b><span id="relogio" aria-hidden="true"></span></p><p>Quando a instalação terminar, esta tela avisa sozinha.</p><div class="barra"><i></i></div></div></div>
+      <div id="concluida" class="concluida" role="status" hidden><div><b>✓ Instalação concluída</b><p>Falta só criar o atalho do comparador na área de trabalho.</p></div><button class="btn" id="continuar">Continuar</button></div>
+      <div id="demorou" class="demorou" hidden><div><b>A tela não mudou?</b><p>Se você fechou a loja, volte para o início e abra de novo. Se na loja aparecer <b>"Remover do Chrome"</b>, a instalação já terminou: <b>não clique nele</b>. Clique aqui em "Já instalei".</p></div><button class="btn2 inicio">Voltar para o início</button><button class="btn" id="jaInstalei">Já instalei</button></div>
+    </section>
+
+    <section id="atalho" class="vista centro" hidden>
+      <span class="selo">INSTALADO</span>
+      <div id="criar">
+        <h1>Último passo: o atalho na área de trabalho</h1>
+        <p class="abre">Com ele, você abre o comparador como qualquer programa, sem precisar lembrar deste site.</p>
+        <p><button class="btn big" id="criarAtalho">Criar o atalho</button></p>
+        <p class="peq">O Chrome vai pedir para confirmar. Clique em <b>"Instalar"</b>.</p>
+        <div id="semConvite" class="aviso" role="status" hidden><p><b>O Chrome não abriu a confirmação.</b> Procure primeiro o ícone "Comparador de remédios" na área de trabalho: o atalho pode já existir.</p><p>Se não existir, clique nos três pontinhos <b>⋮</b> no alto do Chrome, depois em <b>"Transmitir, salvar e compartilhar"</b> e em <b>"Instalar página como app"</b>.</p></div>
+        <p><button class="lk" data-abrir>Abrir o comparador agora, sem criar o atalho</button></p>
+      </div>
+      <div id="pronto" class="pronto" role="status" hidden><img src="icones/icone.svg" alt="" width="72" height="72"><div><h2>Pronto! Da próxima vez, use o ícone "Comparador de remédios" na sua área de trabalho.</h2><p>O comparador abre sozinho em <span id="contagem">8</span> segundos.</p><p><button class="btn" data-abrir>Abrir agora</button></p></div></div>
+    </section>
+
+    <section id="abrindo" class="vista centro" hidden>
+      <img src="icones/icone.svg" alt="" width="88" height="88">
+      <h1>Abrindo o comparador…</h1>
+      <div id="naoAbriu" hidden><p class="abre">O comparador não abriu sozinho.</p><p><button class="btn big" id="tentar">Tentar de novo</button></p></div>
+    </section>
+  </main>
+
+  <footer>Site independente, sem ligação com as farmácias.</footer>
+  <script src="site.js"></script>
+</body>
+</html>
